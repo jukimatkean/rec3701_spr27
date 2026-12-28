@@ -45,7 +45,7 @@ def render(config, calendar, matches):
         json.dump({p["id"]: p["text"] for p in feed if p.get("id")}, f, separators=(",", ":"))
     teams = [{"id": t["team_id"], "name": t["name"]} for t in config["teams"]]
     team_opts = "".join(f'<option value="{t["id"]}">{escape(t["name"])}</option>'
-                        for t in sorted(teams, key=lambda t: t["name"].lower()))
+                        for t in sorted(teams, key=lambda t: int(t["id"])))
     data = {"teams": teams, "posts": feed}
     return f'''<!doctype html>
 <html lang="en">

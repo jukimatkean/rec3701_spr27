@@ -100,7 +100,7 @@ def render(config, players, matches):
         + f'<td class="num">{s["cs"] if s["pos"] == "GK" else "&ndash;"}</td>'
         f'<td class="num">{s["ga"] if s["pos"] == "GK" else "&ndash;"}</td></tr>'
         for s in table_rows)
-    team_opts = "".join(f'<option value="{tid}">{name}</option>' for tid, name in sorted(team_map.items(), key=lambda x: x[1].lower()))
+    team_opts = "".join(f'<option value="{tid}">{name}</option>' for tid, name in sorted(team_map.items(), key=lambda x: int(x[0])))
     status = (f"After {played} round{'s' if played != 1 else ''} played" if played
               else "Season not started &mdash; every player at zero until Round 1 is simulated")
 

@@ -82,13 +82,14 @@
       return '<li class="' + cls.trim() + '"><b>' + (i + 1) + '</b><span>' + esc(teamName(tid)) + '</span></li>';
     }).join('') + '</ol>' + (s.status === 'open' ? '<p class="db-note">A check mark means that team has sent its choices.</p>' : '') + allRounds(r);
   }
-  // every round at once: one row per team (in Round 1 order), its pick number in each round, and the total
+  // every round at once: one row per team (Team 1 to Team N), its pick number in each round, and the total
   function allRounds(cur) {
     var lo = dd.sp.live_order || [];
     if (!lo.length) return '';
     var done = st().resolved || [];
     var head = lo.map(function (x, i) { return '<th scope="col"' + (i + 1 === cur ? ' class="cur"' : '') + '>R' + (i + 1) + '</th>'; }).join('');
-    var rows = lo[0].map(function (tid) {
+    // rows in team order (Team 1 to Team N); the round columns still show each pick number
+    var rows = lo[0].slice().sort(function (a, b) { return Number(a) - Number(b); }).map(function (tid) {
       var tot = 0;
       var cells = lo.map(function (ids, i) {
         var k = ids.indexOf(String(tid)) + 1; tot += k;
