@@ -8,11 +8,10 @@ REC3701 meets on Mondays. Season Jan 19 - May 13, 2027.
 
 ## League format
 - Live Draft: Mon Jan 25 in class (9-player equal starter pack + 9 live rounds on /draft/).
-- 25 rounds, full round robin: every team plays the other 24 once (12 home, 12 away) and has 1 bye.
-- 14 match Mondays, Feb 1 - May 10. Two rounds per Monday, except the three Owners' Meeting Mondays, which have one.
-- Spring break: no matches Mon Mar 15 (assumed; change data/season_calendar.json if the break is a different week).
-- Trade sessions: Owners' Meetings Mon Feb 15, Mar 8, Apr 12; sessions close before Rounds 6, 11 and 18.
-- Playoff qualifiers: top 10. Performance-clause targets at Round 25: strict top 8, standard top 15, loose top 23.
+- One game a week: 13 rounds on Mondays, Feb 1 - May 3. Every team plays 12 games (6 home, 6 away) against 12 different opponents and has 1 bye. Built by `engine/generate_schedule_weekly.py` (not generate_schedule.py, which makes a full 25-round round robin).
+- Spring break Mar 15-21: no match Mon Mar 15. Mon May 10: no match (final standings).
+- Trade sessions: Owners' Meetings Mon Feb 15, Mar 8, Apr 5; sessions close before Rounds 4, 7 and 10.
+- Playoff qualifiers: top 10. Performance-clause targets at Round 13: strict top 8, standard top 15, loose top 23.
 
 ## Before the first class
 1. **New Google Sheet and Apps Script.** Create a new Sheet (never reuse the SPM261 or SPM495 Sheet). Extensions > Apps Script, paste in `backend.gs`, then Deploy > New deployment > Web app (Execute as Me, access Anyone).

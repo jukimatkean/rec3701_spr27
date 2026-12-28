@@ -1,121 +1,104 @@
 {
-  "_notes": "Spring 2027, REC3701 meets Mondays. Season Jan 19 - May 13. Draft Day Mon Jan 25 (live draft in class). 25 rounds on 14 Mondays Feb 1 - May 10: two rounds per Monday, one round on the three Owners' Meeting Mondays (Feb 15, Mar 8, Apr 12). Spring break week (Mon Mar 15) has no matches.",
+  "_notes": "Spring 2027, REC3701 meets Mondays. Season Jan 19 - May 13. Draft Day Mon Jan 25 (live draft in class). One round per Monday: 13 rounds Feb 1 - May 3 (each team plays 12 games, 6 home and 6 away, and has 1 bye). Spring break Mar 15-21 (no match Mon Mar 15). Owners' Meetings Mon Feb 15, Mar 8, Apr 5. Mon May 10 has no match (final standings).",
   "draft_day": "2027-01-25",
-  "match_days": "Mondays, two rounds per match day (one round on Owners' Meeting days Feb 15, Mar 8, Apr 12). No matches Mon Mar 15 (spring break).",
+  "match_days": "Mondays, one round per match day, Feb 1 - May 3. No match Mon Mar 15 (spring break).",
   "trade_day": "2027-02-15",
   "match_day_schedule": [
     {
       "date": "2027-02-01",
       "rounds": [
-        1,
-        2
+        1
       ]
     },
     {
       "date": "2027-02-08",
       "rounds": [
-        3,
-        4
+        2
       ]
     },
     {
       "date": "2027-02-15",
       "rounds": [
-        5
+        3
       ]
     },
     {
       "date": "2027-02-22",
       "rounds": [
-        6,
-        7
+        4
       ]
     },
     {
       "date": "2027-03-01",
       "rounds": [
-        8,
-        9
+        5
       ]
     },
     {
       "date": "2027-03-08",
       "rounds": [
-        10
+        6
       ]
     },
     {
       "date": "2027-03-22",
       "rounds": [
-        11,
-        12
+        7
       ]
     },
     {
       "date": "2027-03-29",
       "rounds": [
-        13,
-        14
+        8
       ]
     },
     {
       "date": "2027-04-05",
       "rounds": [
-        15,
-        16
+        9
       ]
     },
     {
       "date": "2027-04-12",
       "rounds": [
-        17
+        10
       ]
     },
     {
       "date": "2027-04-19",
       "rounds": [
-        18,
-        19
+        11
       ]
     },
     {
       "date": "2027-04-26",
       "rounds": [
-        20,
-        21
+        12
       ]
     },
     {
       "date": "2027-05-03",
       "rounds": [
-        22,
-        23
-      ]
-    },
-    {
-      "date": "2027-05-10",
-      "rounds": [
-        24,
-        25
+        13
       ]
     }
   ],
-  "season_end": "2027-05-10",
+  "season_end": "2027-05-03",
   "owners_meetings": [
     {
       "session": 1,
       "date": "2027-02-15",
-      "closes_before_round": 6
+      "closes_before_round": 4
     },
     {
       "session": 2,
       "date": "2027-03-08",
-      "closes_before_round": 11
+      "closes_before_round": 7
     },
     {
       "session": 3,
-      "date": "2027-04-12",
-      "closes_before_round": 18
+      "date": "2027-04-05",
+      "closes_before_round": 10
     }
   ]
 }
