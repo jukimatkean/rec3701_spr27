@@ -14,3 +14,6 @@ _pulled_tickets_round_*.json
 shots/
 .DS_Store
 Screenshot*.png
+
+# private PIN list (never publish)
+*PINs_PRIVATE*
