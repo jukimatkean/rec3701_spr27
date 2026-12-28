@@ -1,0 +1,143 @@
+{
+  "league_name": "REC3701 Soccer Simulation",
+  "season_label": "Spring 2027",
+  "phase": "pre-draft",
+  "current_round": 0,
+  "season_seed": 20273701,
+  "n_teams": 25,
+  "fan_rank_step": 0.75,
+  "roster_size": 18,
+  "starting_budget": 15000000,
+  "salary_cap": 18000000,
+  "sponsorship_categories_required": 6,
+  "playoff_teams": 10,
+  "champion_team_id": null,
+  "teams": [
+    {
+      "team_id": 0,
+      "name": "Team 1",
+      "owner": "Owner 1"
+    },
+    {
+      "team_id": 1,
+      "name": "Team 2",
+      "owner": "Owner 2"
+    },
+    {
+      "team_id": 2,
+      "name": "Team 3",
+      "owner": "Owner 3"
+    },
+    {
+      "team_id": 3,
+      "name": "Team 4",
+      "owner": "Owner 4"
+    },
+    {
+      "team_id": 4,
+      "name": "Team 5",
+      "owner": "Owner 5"
+    },
+    {
+      "team_id": 5,
+      "name": "Team 6",
+      "owner": "Owner 6"
+    },
+    {
+      "team_id": 6,
+      "name": "Team 7",
+      "owner": "Owner 7"
+    },
+    {
+      "team_id": 7,
+      "name": "Team 8",
+      "owner": "Owner 8"
+    },
+    {
+      "team_id": 8,
+      "name": "Team 9",
+      "owner": "Owner 9"
+    },
+    {
+      "team_id": 9,
+      "name": "Team 10",
+      "owner": "Owner 10"
+    },
+    {
+      "team_id": 10,
+      "name": "Team 11",
+      "owner": "Owner 11"
+    },
+    {
+      "team_id": 11,
+      "name": "Team 12",
+      "owner": "Owner 12"
+    },
+    {
+      "team_id": 12,
+      "name": "Team 13",
+      "owner": "Owner 13"
+    },
+    {
+      "team_id": 13,
+      "name": "Team 14",
+      "owner": "Owner 14"
+    },
+    {
+      "team_id": 14,
+      "name": "Team 15",
+      "owner": "Owner 15"
+    },
+    {
+      "team_id": 15,
+      "name": "Team 16",
+      "owner": "Owner 16"
+    },
+    {
+      "team_id": 16,
+      "name": "Team 17",
+      "owner": "Owner 17"
+    },
+    {
+      "team_id": 17,
+      "name": "Team 18",
+      "owner": "Owner 18"
+    },
+    {
+      "team_id": 18,
+      "name": "Team 19",
+      "owner": "Owner 19"
+    },
+    {
+      "team_id": 19,
+      "name": "Team 20",
+      "owner": "Owner 20"
+    },
+    {
+      "team_id": 20,
+      "name": "Team 21",
+      "owner": "Owner 21"
+    },
+    {
+      "team_id": 21,
+      "name": "Team 22",
+      "owner": "Owner 22"
+    },
+    {
+      "team_id": 22,
+      "name": "Team 23",
+      "owner": "Owner 23"
+    },
+    {
+      "team_id": 23,
+      "name": "Team 24",
+      "owner": "Owner 24"
+    },
+    {
+      "team_id": 24,
+      "name": "Team 25",
+      "owner": "Owner 25"
+    }
+  ],
+  "_notes": "REC3701 Soccer Simulation, Spring 2027. 25 students, one team each; each student is the owner of their team and picks their own team name before Draft Day ('name' stays 'Team N' until then). Copied from the SPM261 Spring 2027 league (no student data). PINs are NOT stored here -- this repo is public; they live only in the Google Sheet Teams tab."
+}
