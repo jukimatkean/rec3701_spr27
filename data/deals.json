@@ -22,7 +22,7 @@
           "flavor": "The biggest name in the market -- everyone wants this jersey.",
           "base_revenue": 3500000,
           "base_clause": "strict",
-          "qty": 4,
+          "qty": 7,
           "min_leverage": 40
         },
         {
@@ -30,7 +30,7 @@
           "flavor": "Nike's closest rival -- nearly as prestigious.",
           "base_revenue": 3000000,
           "base_clause": "strict",
-          "qty": 4,
+          "qty": 7,
           "min_leverage": 30
         },
         {
@@ -38,21 +38,21 @@
           "flavor": "Aggressive challenger brand, hungry for exposure.",
           "base_revenue": 2200000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "Puma",
           "flavor": "Solid mid-market kit deal.",
           "base_revenue": 1800000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "New Balance",
           "flavor": "Reliable, unglamorous, always available.",
           "base_revenue": 1500000,
           "base_clause": "loose",
-          "qty": 6
+          "qty": 10
         }
       ]
     },
@@ -64,7 +64,7 @@
           "flavor": "Wants an exciting, attacking team on the pitch -- flash sells cans.",
           "base_revenue": 2800000,
           "base_clause": "strict",
-          "qty": 4,
+          "qty": 7,
           "min_leverage": 40
         },
         {
@@ -72,28 +72,28 @@
           "flavor": "The default performance-drink partner for a serious club.",
           "base_revenue": 2000000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "Coca-Cola",
           "flavor": "Massive, safe, universally recognized.",
           "base_revenue": 1800000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "Pepsi",
           "flavor": "Coca-Cola's rival -- comparable deal, slightly less reach.",
           "base_revenue": 1600000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "Monster Energy",
           "flavor": "Loud, cheap, easy to get.",
           "base_revenue": 1200000,
           "base_clause": "loose",
-          "qty": 6
+          "qty": 10
         }
       ]
     },
@@ -105,7 +105,7 @@
           "flavor": "The prestige payments partner.",
           "base_revenue": 2500000,
           "base_clause": "strict",
-          "qty": 5,
+          "qty": 8,
           "min_leverage": 40
         },
         {
@@ -113,7 +113,7 @@
           "flavor": "Visa's closest competitor for the same prestige.",
           "base_revenue": 2200000,
           "base_clause": "strict",
-          "qty": 5,
+          "qty": 8,
           "min_leverage": 30
         },
         {
@@ -121,14 +121,14 @@
           "flavor": "Wants a winning, upscale image attached to its card.",
           "base_revenue": 1800000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "PayPal",
           "flavor": "Easy, low-friction, always has room.",
           "base_revenue": 1000000,
           "base_clause": "loose",
-          "qty": 7
+          "qty": 12
         }
       ]
     },
@@ -140,7 +140,7 @@
           "flavor": "The gold standard of sports sponsorship -- wants a true marquee club.",
           "base_revenue": 3000000,
           "base_clause": "strict",
-          "qty": 5,
+          "qty": 8,
           "min_leverage": 40
         },
         {
@@ -148,7 +148,7 @@
           "flavor": "Right behind Emirates in prestige and price.",
           "base_revenue": 2400000,
           "base_clause": "strict",
-          "qty": 5,
+          "qty": 8,
           "min_leverage": 30
         },
         {
@@ -156,14 +156,14 @@
           "flavor": "Solid national carrier, dependable terms.",
           "base_revenue": 1600000,
           "base_clause": "standard",
-          "qty": 6
+          "qty": 10
         },
         {
           "name": "American Airlines",
           "flavor": "Widely available, modest terms.",
           "base_revenue": 1300000,
           "base_clause": "loose",
-          "qty": 7
+          "qty": 12
         }
       ]
     },
@@ -175,7 +175,7 @@
           "flavor": "Premium marque, wants a premium club to match.",
           "base_revenue": 2600000,
           "base_clause": "strict",
-          "qty": 5,
+          "qty": 8,
           "min_leverage": 40
         },
         {
@@ -183,21 +183,21 @@
           "flavor": "Dependable, high-volume, broad reach.",
           "base_revenue": 2000000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "Ford",
           "flavor": "Solid mainstream automotive deal.",
           "base_revenue": 1400000,
           "base_clause": "standard",
-          "qty": 6
+          "qty": 10
         },
         {
           "name": "Hyundai",
           "flavor": "Value-focused, easy to sign.",
           "base_revenue": 1000000,
           "base_clause": "loose",
-          "qty": 6
+          "qty": 10
         }
       ]
     },
@@ -209,7 +209,7 @@
           "flavor": "Wants marketability and star wattage over wins.",
           "base_revenue": 2400000,
           "base_clause": "strict",
-          "qty": 5,
+          "qty": 8,
           "min_leverage": 40
         },
         {
@@ -217,21 +217,21 @@
           "flavor": "Comparable tech-sector prestige deal.",
           "base_revenue": 2000000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "AT&T",
           "flavor": "Telecom partner, steady terms.",
           "base_revenue": 1500000,
           "base_clause": "standard",
-          "qty": 5
+          "qty": 8
         },
         {
           "name": "Verizon",
           "flavor": "AT&T's rival, comparable deal.",
           "base_revenue": 1100000,
           "base_clause": "loose",
-          "qty": 6
+          "qty": 10
         }
       ]
     }
