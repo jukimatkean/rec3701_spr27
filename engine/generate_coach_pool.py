@@ -1,5 +1,5 @@
 """
-Generates data/coach_pool.json and assets/coaches/pool_<id>.svg -- the 30
+Generates data/coach_pool.json and assets/coaches/pool_<id>.svg -- the 40
 Head Coach candidates an owner can hire on the /coach/ page (one team per
 coach, first come first served, before Round 1).
 
@@ -9,7 +9,7 @@ personality and speaking voice (used by the Gemini head coach in
 backend.gs), a salary tier and the small match edge that tier buys.
 
 Fairness by design:
-- 5 salary tiers x 6 coaches. Every tier has all 6 coaching philosophies,
+- 5 salary tiers x 8 coaches. Every tier has all 6 coaching philosophies,
   so any style can be hired at any price.
 - The salary is paid once, from the club budget, when the owner hires
   (the start of the season). A pricier coach gives a small Attack/Defense
@@ -53,6 +53,12 @@ PEOPLE = [
     ("Sofia Albers", "she", "Belgium"), ("Owen Whitlock", "he", "Wales"), ("Rowan Abara", "they", "Canada"),
     ("Elias Sorensen", "he", "Denmark"), ("Maria Castell", "she", "Mexico"), ("Felix Ricci", "he", "Switzerland"),
     ("Jonas Mensah", "he", "Ghana"), ("Leah Szabo", "she", "Hungary"), ("Diego Marsh", "he", "USA"),
+    # added for REC3701 (40 coaches): two more per tier, tier 1 first
+    ("Paolo Ventura", "he", "Italy"), ("Akiko Mori", "she", "Japan"),
+    ("Thabo Nkosi", "he", "South Africa"), ("Camila Rojas", "she", "Chile"),
+    ("Jae-won Han", "he", "South Korea"), ("Freya Holm", "she", "Iceland"),
+    ("Luis Batista", "he", "Colombia"), ("Morgan Ellery", "they", "USA"),
+    ("Omar Benali", "he", "Morocco"), ("Keira Doyle", "she", "Australia"),
 ]
 
 CAREERS = [
@@ -81,9 +87,10 @@ def main():
     pool = {}
     for i, (name, pron, nation) in enumerate(PEOPLE):
         cid = i + 1
-        tier = i // 6 + 1
+        # the first 30 keep their tiers (6 each); the 10 added ones go 2 per tier -> 8 per tier
+        tier = i // 6 + 1 if i < 30 else (i - 30) // 2 + 1
         rng = random.Random(9000 + cid)
-        phil = PHILOSOPHIES[i % len(PHILOSOPHIES)]               # all 6 styles in every tier
+        phil = PHILOSOPHIES[i % len(PHILOSOPHIES)] if i < 30 else PHILOSOPHIES[(i * 5 + tier) % len(PHILOSOPHIES)]  # all 6 styles in every tier
         pers = PERSONALITIES[(i + i // 6) % len(PERSONALITIES)]
         lo, hi = YEARS[tier]
         years = rng.randint(lo, hi)
