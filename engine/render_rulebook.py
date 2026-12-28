@@ -224,6 +224,7 @@ def render(config, deals, calendar=None, ltv_deals=None):
           you made.</p>'''),
 
         ("scorecard", "1. The Season Scorecard &mdash; Your Grade", f'''
+          <p><strong>In REC3701 the 100-point Season Scorecard is rescaled to 10 points of your course grade</strong> (your scorecard total divided by 10; for example, 82 out of 100 = 8.2 out of 10).</p>
           <p>100 points across five components. <strong>Ranking, Revenue and Fan Satisfaction are scored
           relative to the rest of the league</strong> &mdash; 1st place earns full points, and every place below the one
           above it costs a flat {RANK_STEP} point, not a fraction of the whole component spread evenly down to zero.

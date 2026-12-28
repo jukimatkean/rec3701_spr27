@@ -122,6 +122,8 @@ def build(config, deals, calendar=None, ltv_deals=None):
 
     # ---- 1. Season Scorecard ----
     doc.add_heading("1. The Season Scorecard — Your Grade", level=1)
+    doc.add_paragraph("In REC3701 the 100-point Season Scorecard is rescaled to 10 points of your course grade "
+                      "(your scorecard total divided by 10; for example, 82 out of 100 = 8.2 out of 10).")
     doc.add_paragraph(
         "100 points across five components. Ranking, Revenue and Fan Satisfaction are scored "
         f"relative to the rest of the league — 1st place earns full points, and every place below the one "
