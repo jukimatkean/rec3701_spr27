@@ -3,7 +3,7 @@
 This repo is a clean copy of the SPM261 Spring 2027 league (au-sm/spm261-spring27, v2027.1.48). It has no student data.
 Site: https://jukimatkean.github.io/rec3701_spr27/ (repo jukimatkean/rec3701_spr27).
 
-It has 25 placeholder teams (one per student), a fresh 489-player pool (season_seed 20273701), and the phase set to pre-draft.
+It has 25 placeholder teams (one per student), a 550-player pool (450 drafted + 100 free agents, season_seed 20273701), and the phase set to pre-draft.
 REC3701 meets on Mondays. Season Jan 19 - May 13, 2027.
 
 ## League format

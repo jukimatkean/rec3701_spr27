@@ -38,7 +38,7 @@ CARD_COPY = {
     "coach": ("Head Coach", "Meet your club's head coach. Sign in with your team PIN and talk about your form, your squad and your next opponent. Your coach knows your numbers and the rulebook, has opinions of their own, and leaves the final call to you. Their mood, shaped by results and how you treat them, moves team strength by up to 2%."),
     "health": ("Player Health Hub", "Pay for treatment from your team's cash: speed up an injured player's return or lift a player's condition for the next round. Opens for Round 3; up to 4 treatments per round."),
     "dashboard": ("Dashboard", "Standings, rosters, salary caps, this week's Player Condition report, and every real submission tool — rename your team, submit your Draft Board, and turn in your weekly lineup."),
-    "draftboard": ("Draft Board", "The full undrafted player pool — search, filter, and sort all 399 players before you rank your own board."),
+    "draftboard": ("Draft Board", "The full undrafted player pool — search, filter, and sort every player before you rank your own board."),
     "fanzone": ("Fan Zone", "What the fans are saying after every match: reactions, goal shout-outs, crowd photos and opinions on your ticket prices. New posts after each round, and owners must reply to their own fans."),
     "scoreboard": ("Scoreboard", "Every game outcome — final scores, goal scorers, the league table with recent form, and results for every round. Updates itself after each round."),
     "schedule": ("Schedule", "Every round's fixtures and date in one place — see what's already final and what's still coming up."),

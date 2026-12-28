@@ -139,5 +139,6 @@
       "owner": "Owner 25"
     }
   ],
-  "_notes": "REC3701 Soccer Simulation, Spring 2027. 25 students, one team each; each student is the owner of their team and picks their own team name before Draft Day ('name' stays 'Team N' until then). Copied from the SPM261 Spring 2027 league (no student data). PINs are NOT stored here -- this repo is public; they live only in the Google Sheet Teams tab."
+  "_notes": "REC3701 Soccer Simulation, Spring 2027. 25 students, one team each; each student is the owner of their team and picks their own team name before Draft Day ('name' stays 'Team N' until then). Copied from the SPM261 Spring 2027 league (no student data). PINs are NOT stored here -- this repo is public; they live only in the Google Sheet Teams tab.",
+  "fa_buffer": 100
 }

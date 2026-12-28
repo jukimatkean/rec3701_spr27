@@ -15,14 +15,16 @@ import json
 import os
 import random
 
-random.seed(42)  # reproducible pool -- same players every run unless config changes
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 with open(os.path.join(BASE, "data", "league_config.json")) as _f:
     _config = json.load(_f)
 N_TEAMS = _config["n_teams"]
 ROSTER_SIZE = _config["roster_size"]
-FA_BUFFER = 40
+# free agents beyond the drafted players (league_config "fa_buffer", default 40)
+FA_BUFFER = int(_config.get("fa_buffer", 40))
+# reproducible pool per league: seeded by this league's season_seed
+random.seed(_config.get("season_seed", 42))
 
 # position group -> squad slots per team (GK/DF/MF/FW), used to size the pool
 SLOTS_PER_TEAM = {"GK": 2, "DF": 6, "MF": 6, "FW": 4}
@@ -32,12 +34,20 @@ FIRST_NAMES = [
     "Pavel","Idris","Bruno","Nico","Felix","Amara","Rafael","Jonas","Tariq","Leon",
     "Mateo","Igor","Sven","Cesar","Rui","Hassan","Emil","Dario","Kofi","Ivan",
     "Omar","Stefan","Luca","Adrian","Kai","Enzo","Youssef","Radek","Nikolai","Tobias",
+    "Jamal","Chris","Tyler","Evan","Malik","Carlos","Javier","Hugo","Theo","Oscar",
+    "Ryan","Jordan","Marcus","Derek","Liam","Noah","Ethan","Mason","Caleb","Isaac",
+    "Hiroshi","Min-jun","Arjun","Ravi","Tunde","Chidi","Emeka","Moussa","Bilal","Karim",
+    "Mateus","Thiago","Joaquin","Santiago","Andres","Sebastian","Elias","Anton","Viktor","Aleksander",
 ]
 LAST_NAMES = [
     "Reyes","Osei","Nowak","Barros","Keller","Novak","Sato","Silva","Petrov","Haddad",
     "Kovac","Diallo","Costa","Ferreira","Weber","Suarez","Almeida","Larsson","Malik","Bauer",
     "Fischer","Ivanov","Duarte","Mensah","Rossi","Berg","Krause","Toure","Vidal","Horvat",
     "Adeyemi","Lindqvist","Moreno","Sokol","Adamu","Braga","Neumann","Kucera","Santos","Wallin",
+    "Johnson","Carter","Brooks","Hayes","Morgan","Bennett","Foster","Price","Coleman","Reed",
+    "Okafor","Nwosu","Boateng","Traore","Kone","Camara","Ndiaye","Sow","Bah","Mbeki",
+    "Garcia","Lopez","Ramirez","Torres","Castillo","Vargas","Herrera","Mendoza","Rojas","Ortega",
+    "Kim","Park","Tanaka","Nakamura","Chen","Nguyen","Singh","Patel","Kaya","Demir",
 ]
 
 POSITIONS = ["GK", "DF", "MF", "FW"]
@@ -108,6 +118,8 @@ def main():
     total_slots = sum(SLOTS_PER_TEAM.values())
     for pos in POSITIONS:
         pool_needed[pos] += round(FA_BUFFER * SLOTS_PER_TEAM[pos] / total_slots)
+    # rounding can leave the total a player or two off: settle it in midfield
+    pool_needed["MF"] += N_TEAMS * ROSTER_SIZE + FA_BUFFER - sum(pool_needed.values())
 
     used_names = set()
     players = []
